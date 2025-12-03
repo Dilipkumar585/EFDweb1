@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EFD App — Web Mock</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+</head>
+
+<body>
+  <div class="app" id="app">
+
+    <header>
+      <div class="left">
+        <div class="hamb" id="hamb">☰</div>
+        <h1>Welcome to EFD App</h1>
+      </div>
+      <div class="profile-btn" id="profileBtn">👤</div>
+    </header>
+
+    <main>
+      <div class="container">
+
+        <div class="welcome">
+          <h2>Welcome to Efuel</h2>
+          <p>Instant Fuel Delivery to Your Location</p>
+        </div>
+
+        <div class="card">
+          <div class="desc">
+            <strong>Driving Mode</strong>
+            <div style="font-size:13px;color:var(--muted);margin-top:6px">
+              Tap to enable protection<br>
+              <span style="font-size:12px">Enable to detect accidents and auto-alert emergency services</span>
+            </div>
+          </div>
+          <div class="toggle" id="driveToggle">
+            <div class="knob" id="knob"></div>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="btn" id="reqFuel"><div class="icon">⛽</div><p>Request Fuel</p></div>
+          <div class="btn" id="liveTrackingBtn"><div class="icon">📍</div><p>Live Tracking</p></div>
+          <div class="btn" id="ambulanceBtn"><div class="icon">🚑</div><p>Ambulance</p></div>
+          <div class="btn" id="mechanicBtn"><div class="icon">🔧</div><p>Mechanic</p></div>
+          <div class="btn" id="paymentsBtn"><div class="icon">💳</div><p>Payments</p></div>
+          <div class="btn" id="ordersBtn"><div class="icon">🕒</div><p>Order History</p></div>
+        </div>
+
+      </div>
+    </main>
+
+    <div class="bottom-nav">
+      <div class="nav-item">🏠 Home</div>
+      <div class="nav-item">🔔 Alerts</div>
+      <div class="nav-item">👛 Wallet</div>
+    </div>
+
+    <div class="drawer" id="drawer">
+      <div class="head">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div style="width:56px;height:56px;border-radius:28px;background:rgba(255,255,255,0.18);display:flex;align-items:center;justify-content:center">👤</div>
+          <div>
+            <div style="font-weight:700">John Doe</div>
+            <div style="font-size:13px;opacity:0.9">john.doe@example.com</div>
+          </div>
+        </div>
+      </div>
+      <div style="padding:16px">
+        <div style="padding:10px 0">🔷 Profile</div>
+        <div style="padding:10px 0">📄 Details</div>
+        <div style="padding:10px 0">🛠️ Service</div>
+        <div style="padding:10px 0;color:var(--muted);font-size:13px;margin-top:20px">
+          EFD App v1.0<br>Emergency Fleet Delivery
+        </div>
+      </div>
+    </div>
+
+    <div class="modal-backdrop" id="modalBackdrop">
+      <div class="modal" id="modalContent"></div>
+    </div>
+
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
